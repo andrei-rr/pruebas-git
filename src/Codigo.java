@@ -6,5 +6,7 @@ public class Codigo {
         System.out.println("me gustan la "+Idea.fun());
 
         int num = 7;
+        String s = "";
+        String a = "GIT"+s;
     }
 }
