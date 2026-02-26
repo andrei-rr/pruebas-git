@@ -4,5 +4,7 @@ public class Codigo {
         System.out.println("El master avanza");
         System.out.println("Conflicto con Master");
         System.out.println("me gustan la "+Idea.fun());
+
+        int num = 7;
     }
 }
